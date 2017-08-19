@@ -5,12 +5,14 @@ Here you will find tutorials related to the data in the main github repository.
 
 ## Tutorials
 
-### Visualizing and Describing Data
+### 1. Visualizing and Describing Data
 
-### Probability and Sampling Distributions
+[TestPage](https://github.com/statisticalconditioning/DesignAnalysis_I/wiki/TestPage)
 
-### Hypothesis Testing adn the *t* test
+### 2. Probability and Sampling Distributions
 
-### One-way ANOVA
+### 3. Hypothesis Testing adn the *t* test
 
-### Factorial ANOVA
+### 4. One-way ANOVA
+
+### 5. Factorial ANOVA
