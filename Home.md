@@ -5,9 +5,10 @@ Here you will find tutorials related to the data in the main github repository.
 
 ## Tutorials
 
-### 1. Visualizing and Describing Data
+### 0. Introduction
+[Getting Data Into SPSS and R]
 
-[TestPage](https://github.com/statisticalconditioning/DesignAnalysis_I/wiki/TestPage)
+### 1. Visualizing and Describing Data
 
 ### 2. Probability and Sampling Distributions
 
