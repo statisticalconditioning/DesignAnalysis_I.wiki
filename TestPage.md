@@ -32,3 +32,18 @@ You can also embed plots, for example:
 ![](TestPage_files/figure-html/pressure-1.png)<!-- -->
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+
+## SPSS
+
+Include SPSS table:
+
+
+```r
+cat(readLines("spss/desc.htm"))
+```
+
+
+
+and graphics:
+
+![](spss/bar.png.bmp)

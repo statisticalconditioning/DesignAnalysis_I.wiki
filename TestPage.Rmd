@@ -30,3 +30,18 @@ plot(pressure)
 ```
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+
+## SPSS
+
+Include SPSS table:
+
+```{r}
+p <- "spss/desc.htm"
+cat(readLines(p))
+```
+
+
+
+and graphics:
+
+![](spss/bar.png.bmp)
