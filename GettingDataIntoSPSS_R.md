@@ -1,0 +1,37 @@
+# GettingDataIntoSPSS_R
+William Murrah  
+August 21, 2017  
+
+
+
+The first step in analyzing data is often getting the data into your chosen software.
+In this tutorial, I demonstrate how to manually enter data into SPSS and R as well as how to import existing date from two common formats.
+
+## Manually Entering Data 
+
+Let's assume you had the following data on five students grades you wanted to enter into SPSS and R. You have 5 cases, in this example students, and two variables, the student's name and their grade.
+
+Student | Grade
+--------|-----
+Bob     | 95
+Sarah   | 98
+Mary    | 80
+Frank   | 82
+Pat     | 78
+
+## SPSS
+
+In SPSS you can enter data the same way you would for many spreadsheet programs (e. g. Excel, Googlesheets). 
+But before you do that you will want to enter information about the two variables.
+Click on the variable tab in the lower left corner of the SPSS Data Editor.
+Then enter the information about each variable.
+Name the variable, select the appropriate variable type, label the variable so it is clear what information is captured by each variable, and select the appropriate scale of measurement.
+
+![](spss/manualVariable.png)
+
+With your variables defined, you are ready to enter the data.
+Click the data view in the bottom left corner of SPSS and enter the data in the empty cells. 
+The rows represent different cases, and the columns diffeent variables.
+Enter the values as below:
+
+![](spss/manualData.png)
