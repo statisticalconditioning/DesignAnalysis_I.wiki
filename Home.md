@@ -10,8 +10,6 @@ Here you will find tutorials related to the data in the main github repository.
 
 ### 1. Visualizing and Describing Data
 
-[TestPage](https://github.com/statisticalconditioning/DesignAnalysis_I/wiki/TestPage)
-
 ### 2. Probability and Sampling Distributions
 
 ### 3. Hypothesis Testing and the *t* test
