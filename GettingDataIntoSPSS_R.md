@@ -28,6 +28,7 @@ Then enter the information about each variable.
 Name the variable, select the appropriate variable type, label the variable so it is clear what information is captured by each variable, and select the appropriate scale of measurement.
 
 ![](spss/manualVar.jpg)
+![](spss/manualVar2.jpg)
 
 With your variables defined, you are ready to enter the data.
 Click the data view in the bottom left corner of SPSS and enter the data in the empty cells. 
