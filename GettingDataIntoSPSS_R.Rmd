@@ -8,7 +8,7 @@ output:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_chunk$set(echo = TRUE, comment = NULL)
 ```
 
 The first step in analyzing data is often getting the data into your chosen software.
@@ -26,7 +26,7 @@ Mary    | 80
 Frank   | 82
 Pat     | 78
 
-## SPSS
+### SPSS
 
 In SPSS you can enter data the same way you would for many spreadsheet programs (e. g. Excel, Googlesheets). 
 But before you do that you will want to enter information about the two variables.
@@ -43,3 +43,66 @@ The rows represent different cases, and the columns diffeent variables.
 Enter the values as below:
 
 ![](spss/manualData.png)
+You can also enter data manually using SPSS syntax.
+
+```
+data list list
+/ Name Grade.
+begin data 
+1  95
+2   98
+3   80
+'Frank'  82
+'Pat'  78
+end data.
+
+value labels 
+Name
+1 'Bob'
+2 'Sarah'
+3 'Mary'
+4 'Frank'
+5 'Pat'.
+
+variable labels
+Name "Student names"
+Grade "Student grade".
+
+variable level
+Name (Nominal)
+grade (scale).
+```
+
+Notice that the `Name` variable was entered as unique numbers and then labelled with the names using the `VALUE LABELS` command. 
+This is not the only way to do this, but makes the most sense to me.
+Note I also labels the variables and set the measurement scale using syntax.
+See the *SPSS Command Syntax Reference* manual accessible in the help menu for more details about these and other commands.
+
+### R
+
+To manually enter the data into R you want to create a dataframe.
+You can do this with the following code:
+
+```{r}
+student_grades <- data.frame(
+  name = c("Bob", "Sarah", "Mary", "Frank", "Pat"),
+  grade = c(95, 98, 80, 82, 78)
+)
+```
+
+This creates an object named `df` that contains the two varibles and related data.
+
+You can view the data frame by typing the name of the object into R as you see below followed by the resulting output.
+
+```{r}
+student_grades
+```
+
+
+## Importing Data
+
+### SPSS
+
+
+### R
+
