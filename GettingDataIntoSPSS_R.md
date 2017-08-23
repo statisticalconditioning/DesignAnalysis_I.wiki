@@ -1,4 +1,4 @@
-# GettingDataIntoSPSS_R
+# Getting Data Into SPSS and R
 
 
 

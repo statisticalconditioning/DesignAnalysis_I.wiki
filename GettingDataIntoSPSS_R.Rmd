@@ -1,5 +1,5 @@
 ---
-title: "GettingDataIntoSPSS_R"
+title: "Getting Data Into SPSS and R"
 output: 
   html_document: 
     keep_md: yes
