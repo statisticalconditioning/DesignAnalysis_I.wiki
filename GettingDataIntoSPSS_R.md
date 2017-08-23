@@ -1,6 +1,4 @@
 # GettingDataIntoSPSS_R
-William Murrah  
-August 21, 2017  
 
 
 
@@ -42,11 +40,11 @@ You can also enter data manually using SPSS syntax.
 data list list
 / Name Grade.
 begin data 
-1  95
+1   95
 2   98
 3   80
-'Frank'  82
-'Pat'  78
+4   82
+5   78
 end data.
 
 value labels 
@@ -107,6 +105,37 @@ student_grades
 
 ### SPSS
 
+To import a file into SPSS click the folder icon in the upper left corner, navigate to the folder that contains the csv file, then change the *Files of type* menu to look for the type of file you are importing (.csv). 
+
+![](spss/importcsv1.jpg)
+Then select the file you wish to open and click **Open**.
+![](spss/importcsv2.jpg)
+This will open a dialog box with 6 steps. 
+1. Click next.
+
+![](spss/importcsv3.jpg)
+2. Make sure thet **Yes** is selected if there are variable names included in the top of the csv, and select **No** otherwise.
+In this example you can see in the preview in the bottom of the dialog box that the variable names "height" and "gender" are included.
+
+![](spss/importcsv4.jpg)
+3. You can click next on step 3 most of the time.
+4. Make sure only the appropriate delimiters are selected on step 4 (here only Comma as this is a csv). Sometimes Space will also be selected and must be unselected to import the data correctly.
+
+![](spss/importcsv5.jpg)
+
+5. Click next on step 5 unless you which to change the variable names.
+
+6. Finally look over the preview to ensure everything looks okay, an click **Finish**. 
+Your data should now be properly imported into SPSS.
 
 ### R
 
+To import a csv file into R, use the `read.csv` function as follows:
+
+
+```r
+height <- read.csv(file = "height.csv", header = TRUE)
+```
+
+Note that you will need to include the file path to the file name in the file argument if it is not in the current directory. 
+The header argument is set to TRUE if the variable names are in the first row of the csv, and FALSE if not.
