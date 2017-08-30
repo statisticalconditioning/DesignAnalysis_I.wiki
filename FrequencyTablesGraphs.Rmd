@@ -22,7 +22,7 @@ For example, let's say you have a small section of a class that took an exam, an
 look at the following data set that contains exam scores for 10 students with their selected race categories.
 
 
-```{r,}
+```{r, results='asis'}
 set.seed(20170830)
 dat <- tibble(
 race = factor(c(1, 2, 2, 1, 1, 3, 1, 2, 2, 1),

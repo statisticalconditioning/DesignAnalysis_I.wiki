@@ -121,32 +121,61 @@ $(document).ready(function () {
 
 
 <p>Once we have our data in our statistical software, we need to become familiar with it. With very small data sets you may be able to gain some understanding of the data by simply looking at the data file, but for most practical settings the data are too complicated to understand in this way. For example, let’s say you have a small section of a class that took an exam, and the exam is a math test with scores that can range from 1 to 25. look at the following data set that contains exam scores for 10 students with their selected race categories.</p>
-<pre><code>
-----------------------
-race           score  
--------------- -------
-Caucasian      6      
-
-Afican Amer.   11     
-
-Afican Amer.   18     
-
-Caucasian      13     
-
-Caucasian      15     
-
-Other          14     
-
-Caucasian      10     
-
-Afican Amer.   9      
-
-Afican Amer.   16     
-
-Caucasian      20     
-----------------------
-
-Table: A simple data set</code></pre>
+<table style="width:31%;">
+<caption>A simple data set</caption>
+<colgroup>
+<col width="20%"></col>
+<col width="9%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">race</th>
+<th align="left">score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Caucasian</td>
+<td align="left">6</td>
+</tr>
+<tr class="even">
+<td align="left">Afican Amer.</td>
+<td align="left">11</td>
+</tr>
+<tr class="odd">
+<td align="left">Afican Amer.</td>
+<td align="left">18</td>
+</tr>
+<tr class="even">
+<td align="left">Caucasian</td>
+<td align="left">13</td>
+</tr>
+<tr class="odd">
+<td align="left">Caucasian</td>
+<td align="left">15</td>
+</tr>
+<tr class="even">
+<td align="left">Other</td>
+<td align="left">14</td>
+</tr>
+<tr class="odd">
+<td align="left">Caucasian</td>
+<td align="left">10</td>
+</tr>
+<tr class="even">
+<td align="left">Afican Amer.</td>
+<td align="left">9</td>
+</tr>
+<tr class="odd">
+<td align="left">Afican Amer.</td>
+<td align="left">16</td>
+</tr>
+<tr class="even">
+<td align="left">Caucasian</td>
+<td align="left">20</td>
+</tr>
+</tbody>
+</table>
 <p>Even with this very small data set, it is difficult to understand the racial composition of the class and how the exams scores are distributed across the possible values. Much of what we do with data analysis is to take something complex and simplify it to the point we can understand it. The trade off is that any way we simplify data, loses information. We want to make sure the insight we gain out-weighs the loss of information.</p>
 <p>Two important methods of simplifying sample data are tabling and graphing variables. When we wish to look at out data one variable at a time, frequency tables and either bar graphs or histograms are often a good place to start. First, we will talk about categorical variables and then numeric variables.</p>
 <div id="categorical-variables" class="section level2">

@@ -10,8 +10,6 @@ look at the following data set that contains exam scores for 10 students with th
 
 
 
-```
-
 ----------------------
 race           score  
 -------------- -------
@@ -37,7 +35,6 @@ Caucasian      20
 ----------------------
 
 Table: A simple data set
-```
 
 Even with this very small data set, it is difficult to understand the racial composition of the class and how the exams scores are distributed across the possible values.
 Much of what we do with data analysis is to take something complex and simplify it to the point we can understand it. 
