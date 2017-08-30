@@ -32,7 +32,7 @@ race = factor(c(1, 2, 2, 1, 1, 3, 1, 2, 2, 1),
 score = round(rnorm(10, 15, 5 ))
 )
 
-kable(dat, caption = "A simple data set")
+pandoc.table(dat, caption = "A simple data set")
 ```
 
 Even with this very small data set, it is difficult to understand the racial composition of the class and how the exams scores are distributed across the possible values.
