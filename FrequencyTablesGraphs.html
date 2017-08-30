@@ -121,12 +121,8 @@ $(document).ready(function () {
 
 
 <p>Once we have our data in our statistical software, we need to become familiar with it. With very small data sets you may be able to gain some understanding of the data by simply looking at the data file, but for most practical settings the data are too complicated to understand in this way. For example, let’s say you have a small section of a class that took an exam, and the exam is a math test with scores that can range from 1 to 25. look at the following data set that contains exam scores for 10 students with their selected race categories.</p>
-<table style="width:31%;">
+<table>
 <caption>A simple data set</caption>
-<colgroup>
-<col width="20%"></col>
-<col width="9%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">race</th>
@@ -181,11 +177,7 @@ $(document).ready(function () {
 <div id="categorical-variables" class="section level2">
 <h2>Categorical Variables</h2>
 <p>For categorical variables we can create a frequency table that displays the frequency of each category represented in our data set. For the race variable in our simple exam score data the frequency table looks like this:</p>
-<table style="width:29%;">
-<colgroup>
-<col width="20%"></col>
-<col width="8%"></col>
-</colgroup>
+<table>
 <thead>
 <tr class="header">
 <th align="left">Var1</th>
@@ -214,12 +206,8 @@ $(document).ready(function () {
 <div id="numeric-variables" class="section level2">
 <h2>Numeric Variables</h2>
 <p>With numeric variables, using a simple frequency table as above is often not useful. For example, we could just table the frequencies of each unique exam score in our data.</p>
-<table style="width:22%;">
+<table>
 <caption>Frequency table of exam scores</caption>
-<colgroup>
-<col width="11%"></col>
-<col width="11%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -270,12 +258,7 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>This is not helpful because each student has a unique exam score, so this is not really different from looking at the raw data. But we can create intervals for the exam scores, and look at the frequency of scores falling within those intervals. A good rule of thumb is to create intervals that result in 5 - 20 grouping of the variable. I prefer to use the range of possible values when creating these intervals. Because our exam ranges from 1 - 25, if we create intervals with a width of 5, we will get 5 possible intervals. The following table shows how each exam score relates to these intervals.</p>
-<table style="width:36%;">
-<colgroup>
-<col width="11%"></col>
-<col width="9%"></col>
-<col width="15%"></col>
-</colgroup>
+<table>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -337,11 +320,7 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>We can use these intervals to create a more meaningful frequency table by tabling the frequency of scores that fall within each interval.</p>
-<table style="width:22%;">
-<colgroup>
-<col width="13%"></col>
-<col width="8%"></col>
-</colgroup>
+<table>
 <thead>
 <tr class="header">
 <th align="left">Var1</th>
@@ -380,12 +359,8 @@ $(document).ready(function () {
 <p>Let’s now assume that the entire school has take the same exam, and we want to compare the distribution of scores in our class to the distibution of score across the entire school.</p>
 <div id="frequency-tables" class="section level3">
 <h3>Frequency Tables</h3>
-<table style="width:29%;">
+<table>
 <caption>Class Race Frequency Table (n = 10)</caption>
-<colgroup>
-<col width="20%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -407,12 +382,8 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table style="width:29%;">
+<table>
 <caption>School Race Frequency Table (n = 2,000)</caption>
-<colgroup>
-<col width="20%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -437,12 +408,8 @@ $(document).ready(function () {
 </div>
 <div id="relative-frequency-tables" class="section level3">
 <h3>Relative Frequency Tables</h3>
-<table style="width:22%;">
+<table>
 <caption>Class Race Relative Frequency Table (n = 10)</caption>
-<colgroup>
-<col width="13%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -472,12 +439,8 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table style="width:22%;">
+<table>
 <caption>School Race Relative Frequency Table (n = 2,000</caption>
-<colgroup>
-<col width="13%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -508,12 +471,8 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>similarly, we can compare the relative frequencies of exam scores</p>
-<table style="width:22%;">
+<table>
 <caption>Class score Relative Frequency Table (n = 10)</caption>
-<colgroup>
-<col width="13%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -543,12 +502,8 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table style="width:22%;">
+<table>
 <caption>School score Relative Frequency Table (n = 2,000)</caption>
-<colgroup>
-<col width="13%"></col>
-<col width="8%"></col>
-</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -583,12 +538,7 @@ $(document).ready(function () {
 <div id="cumulative-frequencies" class="section level2">
 <h2>Cumulative Frequencies</h2>
 <p>We can calculate cumulative frequencies if we want to know how many or what proportion of cases fall below or above a certain value. For example, if we want to know how many students in our class scored a 15 or below we can calculate the cumulative relative frequencies, which just sum all the relative frequencies including and below a particular interval.</p>
-<table style="width:36%;">
-<colgroup>
-<col width="13%"></col>
-<col width="9%"></col>
-<col width="12%"></col>
-</colgroup>
+<table>
 <thead>
 <tr class="header">
 <th align="left">score</th>
