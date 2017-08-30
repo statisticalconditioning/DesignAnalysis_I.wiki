@@ -11,27 +11,27 @@ look at the following data set that contains exam scores for 10 students with th
 
 
 ----------------------
-     race       score 
+race           score  
 -------------- -------
-  Caucasian       6   
+Caucasian      6      
 
- Afican Amer.    11   
+Afican Amer.   11     
 
- Afican Amer.    18   
+Afican Amer.   18     
 
-  Caucasian      13   
+Caucasian      13     
 
-  Caucasian      15   
+Caucasian      15     
 
-    Other        14   
+Other          14     
 
-  Caucasian      10   
+Caucasian      10     
 
- Afican Amer.     9   
+Afican Amer.   9      
 
- Afican Amer.    16   
+Afican Amer.   16     
 
-  Caucasian      20   
+Caucasian      20     
 ----------------------
 
 Table: A simple data set
@@ -53,13 +53,13 @@ For the race variable in our simple exam score data the frequency table looks li
 
 
 ---------------------
-     Var1       Freq 
+Var1           Freq  
 -------------- ------
-  Caucasian      5   
+Caucasian      5     
 
- Afican Amer.    4   
+Afican Amer.   4     
 
-    Other        1   
+Other          1     
 ---------------------
 
 This table is much more informative.
@@ -79,27 +79,27 @@ For example, we could just table the frequencies of each unique exam score in ou
 
 
 --------------
- score   Freq 
+score   Freq  
 ------- ------
-   6      1   
+6       1     
 
-   9      1   
+9       1     
 
-  10      1   
+10      1     
 
-  11      1   
+11      1     
 
-  13      1   
+13      1     
 
-  14      1   
+14      1     
 
-  15      1   
+15      1     
 
-  16      1   
+16      1     
 
-  18      1   
+18      1     
 
-  20      1   
+20      1     
 --------------
 
 Table: Frequency table of exam scores
@@ -113,44 +113,44 @@ The following table shows how each exam score relates to these intervals.
 
 
 --------------------------
- score   Freq   intervals 
+score   Freq   intervals  
 ------- ------ -----------
-   6      1      (5,10]   
+6       1      (5,10]     
 
-   9      1      (5,10]   
+9       1      (5,10]     
 
-  10      1      (5,10]   
+10      1      (5,10]     
 
-  11      1      (10,15]  
+11      1      (10,15]    
 
-  13      1      (10,15]  
+13      1      (10,15]    
 
-  14      1      (10,15]  
+14      1      (10,15]    
 
-  15      1      (10,15]  
+15      1      (10,15]    
 
-  16      1      (15,20]  
+16      1      (15,20]    
 
-  18      1      (15,20]  
+18      1      (15,20]    
 
-  20      1      (15,20]  
+20      1      (15,20]    
 --------------------------
 
 We can use these intervals to create a more meaningful frequency table by tabling the frequency of scores that fall within each interval.
 
 
 ----------------
-  Var1     Freq 
+Var1      Freq  
 --------- ------
-  (0,5]     0   
+(0,5]     0     
 
- (5,10]     3   
+(5,10]    3     
 
- (10,15]    4   
+(10,15]   4     
 
- (15,20]    3   
+(15,20]   3     
 
- (20,25]    0   
+(20,25]   0     
 ----------------
 
 Now we see clearly that all of our students scored between 5 and 20 points on the exam.
@@ -169,26 +169,26 @@ Let's now assume that the entire school has take the same exam, and we want to c
 ### Frequency Tables
 
 ---------------------
-     Race       Freq 
+Race           Freq  
 -------------- ------
-  Caucasian      5   
+Caucasian      5     
 
- Afican Amer.    4   
+Afican Amer.   4     
 
-    Other        1   
+Other          1     
 ---------------------
 
 Table: Class Race Frequency Table (n = 10)
 
 
 ---------------------
-     Race       Freq 
+Race           Freq  
 -------------- ------
-  Caucasian     1231 
+Caucasian      1231  
 
- Afican Amer.   570  
+Afican Amer.   570   
 
-    Other       199  
+Other          199   
 ---------------------
 
 Table: School Race Frequency Table (n = 2,000)
@@ -196,34 +196,34 @@ Table: School Race Frequency Table (n = 2,000)
 ### Relative Frequency Tables
 
 ----------------
-  Race     Freq 
+Race      Freq  
 --------- ------
-  (0,5]     0   
+(0,5]     0     
 
- (5,10]    0.3  
+(5,10]    0.3   
 
- (10,15]   0.4  
+(10,15]   0.4   
 
- (15,20]   0.3  
+(15,20]   0.3   
 
- (20,25]    0   
+(20,25]   0     
 ----------------
 
 Table: Class Race Relative Frequency Table (n = 10)
 
 
 ----------------
-  Race     Freq 
+Race      Freq  
 --------- ------
-  (0,5]    0.03 
+(0,5]     0.03  
 
- (5,10]    0.2  
+(5,10]    0.2   
 
- (10,15]   0.4  
+(10,15]   0.4   
 
- (15,20]   0.3  
+(15,20]   0.3   
 
- (20,25]   0.1  
+(20,25]   0.1   
 ----------------
 
 Table: School Race Relative Frequency Table (n = 2,000
@@ -233,34 +233,34 @@ similarly, we can compare the relative frequencies of exam scores
 
 
 ----------------
-  score    Freq 
+score     Freq  
 --------- ------
-  (0,5]     0   
+(0,5]     0     
 
- (5,10]    0.3  
+(5,10]    0.3   
 
- (10,15]   0.4  
+(10,15]   0.4   
 
- (15,20]   0.3  
+(15,20]   0.3   
 
- (20,25]    0   
+(20,25]   0     
 ----------------
 
 Table: Class score Relative Frequency Table (n = 10)
 
 
 ----------------
-  score    Freq 
+score     Freq  
 --------- ------
-  (0,5]    0.03 
+(0,5]     0.03  
 
- (5,10]    0.2  
+(5,10]    0.2   
 
- (10,15]   0.4  
+(10,15]   0.4   
 
- (15,20]   0.3  
+(15,20]   0.3   
 
- (20,25]   0.1  
+(20,25]   0.1   
 ----------------
 
 Table: School score Relative Frequency Table (n = 2,000)
@@ -273,17 +273,17 @@ For example, if we want to know how many students in our class scored a 15 or be
 
 
 --------------------------
-  score    Freq   cumfreq 
+score     Freq   cumfreq  
 --------- ------ ---------
-  (0,5]     0        0    
+(0,5]     0      0        
 
- (5,10]    0.3      0.3   
+(5,10]    0.3    0.3      
 
- (10,15]   0.4      0.7   
+(10,15]   0.4    0.7      
 
- (15,20]   0.3       1    
+(15,20]   0.3    1        
 
- (20,25]    0        1    
+(20,25]   0      1        
 --------------------------
 
 This table shows that .70 or 70% of the students in our class scored a 15 or below.

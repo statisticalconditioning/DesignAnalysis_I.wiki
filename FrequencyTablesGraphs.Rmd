@@ -11,6 +11,7 @@ knitr::opts_chunk$set(echo = FALSE, comment = NULL, warning = FALSE)
 library(pander)
 library(tidyverse)
 library(lattice)
+panderOptions('table.alignment.default', "left")
 ```
 
 
