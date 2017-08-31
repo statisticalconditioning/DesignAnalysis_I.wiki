@@ -121,8 +121,12 @@ $(document).ready(function () {
 
 
 <p>Once we have our data in our statistical software, we need to become familiar with it. With very small data sets you may be able to gain some understanding of the data by simply looking at the data file, but for most practical settings the data are too complicated to understand in this way. For example, let’s say you have a small section of a class that took an exam, and the exam is a math test with scores that can range from 1 to 25. look at the following data set that contains exam scores for 10 students with their selected race categories.</p>
-<table>
+<table style="width:32%;">
 <caption>A simple data set</caption>
+<colgroup>
+<col width="22%"></col>
+<col width="9%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">race</th>
@@ -135,11 +139,11 @@ $(document).ready(function () {
 <td align="left">6</td>
 </tr>
 <tr class="even">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">11</td>
 </tr>
 <tr class="odd">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">18</td>
 </tr>
 <tr class="even">
@@ -159,11 +163,11 @@ $(document).ready(function () {
 <td align="left">10</td>
 </tr>
 <tr class="even">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">9</td>
 </tr>
 <tr class="odd">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">16</td>
 </tr>
 <tr class="even">
@@ -177,7 +181,11 @@ $(document).ready(function () {
 <div id="categorical-variables" class="section level2">
 <h2>Categorical Variables</h2>
 <p>For categorical variables we can create a frequency table that displays the frequency of each category represented in our data set. For the race variable in our simple exam score data the frequency table looks like this:</p>
-<table>
+<table style="width:31%;">
+<colgroup>
+<col width="22%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Var1</th>
@@ -190,7 +198,7 @@ $(document).ready(function () {
 <td align="left">5</td>
 </tr>
 <tr class="even">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">4</td>
 </tr>
 <tr class="odd">
@@ -200,14 +208,18 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>This table is much more informative. We can see that half of the class is Caucasian, four students are African American,and one has selected the other racial category. We can also use the bar plot to visualize the information in this frequency table:</p>
-<p><img src="data:image/png;base64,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" /><!-- --></p>
-<p>Note that the bar plot simply plots the frequency of each category in our data set. also note the spaces between the bars. This spacing distinguishes the bar plot from the histogram we will discuss below.</p>
+<p><img src="data:image/png;base64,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" /><!-- --></p>
+<p>Note that the bar plot simply plots the frequency of each category in our data set. Also note the spaces between the bars. This spacing distinguishes the bar plot from the histogram we will discuss below.</p>
 </div>
 <div id="numeric-variables" class="section level2">
 <h2>Numeric Variables</h2>
 <p>With numeric variables, using a simple frequency table as above is often not useful. For example, we could just table the frequencies of each unique exam score in our data.</p>
-<table>
+<table style="width:22%;">
 <caption>Frequency table of exam scores</caption>
+<colgroup>
+<col width="11%"></col>
+<col width="11%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -258,7 +270,12 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>This is not helpful because each student has a unique exam score, so this is not really different from looking at the raw data. But we can create intervals for the exam scores, and look at the frequency of scores falling within those intervals. A good rule of thumb is to create intervals that result in 5 - 20 grouping of the variable. I prefer to use the range of possible values when creating these intervals. Because our exam ranges from 1 - 25, if we create intervals with a width of 5, we will get 5 possible intervals. The following table shows how each exam score relates to these intervals.</p>
-<table>
+<table style="width:36%;">
+<colgroup>
+<col width="11%"></col>
+<col width="9%"></col>
+<col width="15%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -320,7 +337,11 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>We can use these intervals to create a more meaningful frequency table by tabling the frequency of scores that fall within each interval.</p>
-<table>
+<table style="width:22%;">
+<colgroup>
+<col width="13%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Var1</th>
@@ -359,8 +380,12 @@ $(document).ready(function () {
 <p>Let’s now assume that the entire school has take the same exam, and we want to compare the distribution of scores in our class to the distibution of score across the entire school.</p>
 <div id="frequency-tables" class="section level3">
 <h3>Frequency Tables</h3>
-<table>
+<table style="width:31%;">
 <caption>Class Race Frequency Table (n = 10)</caption>
+<colgroup>
+<col width="22%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -373,7 +398,7 @@ $(document).ready(function () {
 <td align="left">5</td>
 </tr>
 <tr class="even">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">4</td>
 </tr>
 <tr class="odd">
@@ -382,8 +407,12 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table>
+<table style="width:31%;">
 <caption>School Race Frequency Table (n = 2,000)</caption>
+<colgroup>
+<col width="22%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -396,7 +425,7 @@ $(document).ready(function () {
 <td align="left">1231</td>
 </tr>
 <tr class="even">
-<td align="left">Afican Amer.</td>
+<td align="left">African Amer.</td>
 <td align="left">570</td>
 </tr>
 <tr class="odd">
@@ -408,8 +437,12 @@ $(document).ready(function () {
 </div>
 <div id="relative-frequency-tables" class="section level3">
 <h3>Relative Frequency Tables</h3>
-<table>
+<table style="width:22%;">
 <caption>Class Race Relative Frequency Table (n = 10)</caption>
+<colgroup>
+<col width="13%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -439,8 +472,12 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table>
+<table style="width:22%;">
 <caption>School Race Relative Frequency Table (n = 2,000</caption>
+<colgroup>
+<col width="13%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">Race</th>
@@ -471,8 +508,12 @@ $(document).ready(function () {
 </tbody>
 </table>
 <p>similarly, we can compare the relative frequencies of exam scores</p>
-<table>
+<table style="width:22%;">
 <caption>Class score Relative Frequency Table (n = 10)</caption>
+<colgroup>
+<col width="13%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -502,8 +543,12 @@ $(document).ready(function () {
 </tr>
 </tbody>
 </table>
-<table>
+<table style="width:22%;">
 <caption>School score Relative Frequency Table (n = 2,000)</caption>
+<colgroup>
+<col width="13%"></col>
+<col width="8%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>
@@ -538,7 +583,12 @@ $(document).ready(function () {
 <div id="cumulative-frequencies" class="section level2">
 <h2>Cumulative Frequencies</h2>
 <p>We can calculate cumulative frequencies if we want to know how many or what proportion of cases fall below or above a certain value. For example, if we want to know how many students in our class scored a 15 or below we can calculate the cumulative relative frequencies, which just sum all the relative frequencies including and below a particular interval.</p>
-<table>
+<table style="width:36%;">
+<colgroup>
+<col width="13%"></col>
+<col width="9%"></col>
+<col width="12%"></col>
+</colgroup>
 <thead>
 <tr class="header">
 <th align="left">score</th>

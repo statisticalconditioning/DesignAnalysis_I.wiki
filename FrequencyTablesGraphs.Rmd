@@ -13,7 +13,7 @@ library(pander)
 library(tidyverse)
 library(lattice)
 panderOptions('table.alignment.default', "left")
-panderOptions('table.style', 'rmarkdown')
+panderOptions('table.style', 'multiline')
 ```
 
 
@@ -28,7 +28,7 @@ set.seed(20170830)
 dat <- tibble(
 race = factor(c(1, 2, 2, 1, 1, 3, 1, 2, 2, 1),
                labels = c("Caucasian",
-                          "Afican Amer.",
+                          "African Amer.",
                           "Other")),
 score = round(rnorm(10, 15, 5 ))
 )
@@ -65,7 +65,7 @@ barplot(table(dat$race),
 ```
 
 Note that the bar plot simply plots the frequency of each category in our data set.
-also note the spaces between the bars. 
+Also note the spaces between the bars. 
 This spacing distinguishes the bar plot from the histogram we will discuss below.
 
 ## Numeric Variables
@@ -118,7 +118,7 @@ n = 2000
 schooldat <- tibble(
 race = factor(sample(1:3, size = n,replace = TRUE, prob = c(.6, .3, .1)),
                labels = c("Caucasian",
-                          "Afican Amer.",
+                          "African Amer.",
                           "Other")),
 score = round(rnorm(n, 15, 5 )),
 interval = cut(as.numeric(score), breaks = seq(0, 25, by = 5))
