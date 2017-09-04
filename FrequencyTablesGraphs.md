@@ -10,29 +10,18 @@ look at the following data set that contains exam scores for 10 students with th
 
 
 
------------------------
-race            score  
---------------- -------
-Caucasian       6      
-
-African Amer.   11     
-
-African Amer.   18     
-
-Caucasian       13     
-
-Caucasian       15     
-
-Other           14     
-
-Caucasian       10     
-
-African Amer.   9      
-
-African Amer.   16     
-
-Caucasian       20     
------------------------
+| race          | score |
+|:--------------|:------|
+| Caucasian     | 6     |
+| African Amer. | 11    |
+| African Amer. | 18    |
+| Caucasian     | 13    |
+| Caucasian     | 15    |
+| Other         | 14    |
+| Caucasian     | 10    |
+| African Amer. | 9     |
+| African Amer. | 16    |
+| Caucasian     | 20    |
 
 Table: A simple data set
 
@@ -52,15 +41,11 @@ For the race variable in our simple exam score data the frequency table looks li
 
 
 
-----------------------
-Var1            Freq  
---------------- ------
-Caucasian       5     
-
-African Amer.   4     
-
-Other           1     
-----------------------
+| Var1          | Freq |
+|:--------------|:-----|
+| Caucasian     | 5    |
+| African Amer. | 4    |
+| Other         | 1    |
 
 This table is much more informative.
 We can see that half of the class is Caucasian, four students are African American,and one has selected the other racial category.
@@ -78,29 +63,18 @@ With numeric variables, using a simple frequency table as above is often not use
 For example, we could just table the frequencies of each unique exam score in our data.
 
 
---------------
-score   Freq  
-------- ------
-6       1     
-
-9       1     
-
-10      1     
-
-11      1     
-
-13      1     
-
-14      1     
-
-15      1     
-
-16      1     
-
-18      1     
-
-20      1     
---------------
+| score | Freq |
+|:------|:-----|
+| 6     | 1    |
+| 9     | 1    |
+| 10    | 1    |
+| 11    | 1    |
+| 13    | 1    |
+| 14    | 1    |
+| 15    | 1    |
+| 16    | 1    |
+| 18    | 1    |
+| 20    | 1    |
 
 Table: Frequency table of exam scores
 
@@ -112,46 +86,29 @@ Because our exam ranges from 1 - 25, if we create intervals with a width of 5, w
 The following table shows how each exam score relates to these intervals.
 
 
---------------------------
-score   Freq   intervals  
-------- ------ -----------
-6       1      (5,10]     
-
-9       1      (5,10]     
-
-10      1      (5,10]     
-
-11      1      (10,15]    
-
-13      1      (10,15]    
-
-14      1      (10,15]    
-
-15      1      (10,15]    
-
-16      1      (15,20]    
-
-18      1      (15,20]    
-
-20      1      (15,20]    
---------------------------
+| score | Freq | intervals |
+|:------|:-----|:----------|
+| 6     | 1    | (5,10]    |
+| 9     | 1    | (5,10]    |
+| 10    | 1    | (5,10]    |
+| 11    | 1    | (10,15]   |
+| 13    | 1    | (10,15]   |
+| 14    | 1    | (10,15]   |
+| 15    | 1    | (10,15]   |
+| 16    | 1    | (15,20]   |
+| 18    | 1    | (15,20]   |
+| 20    | 1    | (15,20]   |
 
 We can use these intervals to create a more meaningful frequency table by tabling the frequency of scores that fall within each interval.
 
 
-----------------
-Var1      Freq  
---------- ------
-(0,5]     0     
-
-(5,10]    3     
-
-(10,15]   4     
-
-(15,20]   3     
-
-(20,25]   0     
-----------------
+| Var1    | Freq |
+|:--------|:-----|
+| (0,5]   | 0    |
+| (5,10]  | 3    |
+| (10,15] | 4    |
+| (15,20] | 3    |
+| (20,25] | 0    |
 
 Now we see clearly that all of our students scored between 5 and 20 points on the exam.
 We can plot these data with a histogram.
@@ -168,63 +125,45 @@ Let's now assume that the entire school has take the same exam, and we want to c
 
 ### Frequency Tables
 
-----------------------
-Race            Freq  
---------------- ------
-Caucasian       5     
-
-African Amer.   4     
-
-Other           1     
-----------------------
+| Race          | Freq |
+|:--------------|:-----|
+| Caucasian     | 5    |
+| African Amer. | 4    |
+| Other         | 1    |
 
 Table: Class Race Frequency Table (n = 10)
 
 
-----------------------
-Race            Freq  
---------------- ------
-Caucasian       1231  
 
-African Amer.   570   
-
-Other           199   
-----------------------
+| Race          | Freq |
+|:--------------|:-----|
+| Caucasian     | 1231 |
+| African Amer. | 570  |
+| Other         | 199  |
 
 Table: School Race Frequency Table (n = 2,000)
 
 ### Relative Frequency Tables
 
-----------------
-Race      Freq  
---------- ------
-(0,5]     0     
-
-(5,10]    0.3   
-
-(10,15]   0.4   
-
-(15,20]   0.3   
-
-(20,25]   0     
-----------------
+| Race    | Freq |
+|:--------|:-----|
+| (0,5]   | 0    |
+| (5,10]  | 0.3  |
+| (10,15] | 0.4  |
+| (15,20] | 0.3  |
+| (20,25] | 0    |
 
 Table: Class Race Relative Frequency Table (n = 10)
 
 
-----------------
-Race      Freq  
---------- ------
-(0,5]     0.03  
 
-(5,10]    0.2   
-
-(10,15]   0.4   
-
-(15,20]   0.3   
-
-(20,25]   0.1   
-----------------
+| Race    | Freq |
+|:--------|:-----|
+| (0,5]   | 0.03 |
+| (5,10]  | 0.2  |
+| (10,15] | 0.4  |
+| (15,20] | 0.3  |
+| (20,25] | 0.1  |
 
 Table: School Race Relative Frequency Table (n = 2,000
 
@@ -232,36 +171,25 @@ similarly, we can compare the relative frequencies of exam scores
 
 
 
-----------------
-score     Freq  
---------- ------
-(0,5]     0     
-
-(5,10]    0.3   
-
-(10,15]   0.4   
-
-(15,20]   0.3   
-
-(20,25]   0     
-----------------
+| score   | Freq |
+|:--------|:-----|
+| (0,5]   | 0    |
+| (5,10]  | 0.3  |
+| (10,15] | 0.4  |
+| (15,20] | 0.3  |
+| (20,25] | 0    |
 
 Table: Class score Relative Frequency Table (n = 10)
 
 
-----------------
-score     Freq  
---------- ------
-(0,5]     0.03  
 
-(5,10]    0.2   
-
-(10,15]   0.4   
-
-(15,20]   0.3   
-
-(20,25]   0.1   
-----------------
+| score   | Freq |
+|:--------|:-----|
+| (0,5]   | 0.03 |
+| (5,10]  | 0.2  |
+| (10,15] | 0.4  |
+| (15,20] | 0.3  |
+| (20,25] | 0.1  |
 
 Table: School score Relative Frequency Table (n = 2,000)
 
@@ -272,19 +200,13 @@ We can calculate cumulative frequencies if we want to know how many or what prop
 For example, if we want to know how many students in our class scored a 15 or below we can calculate the cumulative relative frequencies, which just sum all the relative frequencies including and below a particular interval.
 
 
---------------------------
-score     Freq   cumfreq  
---------- ------ ---------
-(0,5]     0      0        
-
-(5,10]    0.3    0.3      
-
-(10,15]   0.4    0.7      
-
-(15,20]   0.3    1        
-
-(20,25]   0      1        
---------------------------
+| score   | Freq | cumfreq |
+|:--------|:-----|:--------|
+| (0,5]   | 0    | 0       |
+| (5,10]  | 0.3  | 0.3     |
+| (10,15] | 0.4  | 0.7     |
+| (15,20] | 0.3  | 1       |
+| (20,25] | 0    | 1       |
 
 This table shows that .70 or 70% of the students in our class scored a 15 or below.
 If we want to know how many students score above a particular interval we can either calculate a cumulative frequency starting at the bottom of the table and summing up the table, or we can simply subtract the cumulative frequecy below that interval from 1.00. 

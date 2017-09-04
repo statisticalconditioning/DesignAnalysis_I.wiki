@@ -13,7 +13,7 @@ library(pander)
 library(tidyverse)
 library(lattice)
 panderOptions('table.alignment.default', "left")
-panderOptions('table.style', 'multiline')
+panderOptions('table.style', 'rmarkdown')
 ```
 
 
