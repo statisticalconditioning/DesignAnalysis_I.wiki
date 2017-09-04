@@ -147,6 +147,7 @@ $$
 $$
 \mu = \frac{\Sigma x}{N}, \quad \sigma^2 = \frac{\Sigma(x - \mu)^2}{N}.
 $$
+
 Comparing the formulae for the mean and variance makes clear that the variance is the mean squared deviation. 
 
 ## Standard Deviation
