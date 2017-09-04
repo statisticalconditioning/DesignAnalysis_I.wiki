@@ -89,11 +89,13 @@ $$
 \sigma^2 = \frac{SS}{N} = \frac{\Sigma(x - \mu)^2}{N}
 $$
 
+
 The sample variance is calculated in a similar way:
 
 $$
 s^2 = \frac{\Sigma{(x - M)^2}}{n - 1}
 $$
+
 ### Comparing formulae for mean and variance
 
 $$
