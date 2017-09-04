@@ -10,6 +10,10 @@ Here you will find tutorials related to the data in the main github repository.
 
 ### 1. Visualizing and Describing Data
 
+[Central Tendency](https://github.com/statisticalconditioning/DesignAnalysis_I/wiki/Central_Tendency)
+
+[Variability](https://github.com/statisticalconditioning/DesignAnalysis_I/wiki/Variability)
+
 ### 2. Probability and Sampling Distributions
 
 ### 3. Hypothesis Testing and the *t* test
