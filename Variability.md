@@ -17,7 +17,7 @@ $y$          | Dependent Variable
 $x$          |Independent Variable
 $N$          |Population size
 $n$          |Sample size
-$\Sigma$     |Sum of
+$\Sigma$      |Sum of
 $\mu$        |Population mean
 $M$          |sample mean (also often  $\bar{x}$)
 $M_w$        | Weighted mean (or $\bar{x}_w$ )
@@ -42,11 +42,7 @@ Ideally, we want a single number that represents the typical variation from the 
 The range is the simplest way to describe variability or how scores are dispersed across possible values.
 The range is the difference between the highest and lowest values in the variable.
 
-<p>
-<span class="math display">\[
-\text{Range} = \text{Highest} - \text{Lowest}
-\]</span>
-</p>
+     Range = Highest - Lowest
 
 The range is useful for identifying outliers. 
 But it is also very sensitive to outliers. 
