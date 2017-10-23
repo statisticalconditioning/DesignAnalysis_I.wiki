@@ -1,10 +1,5 @@
 # Central Tendency and Variability
 
-
-
-
-
-
 ## Important Notation
 
 Scientific notation, while often confusing and frustrating initially, is very useful in helping to convey complex ideas in a compact and precise manner.
